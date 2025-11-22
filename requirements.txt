@@ -2,5 +2,5 @@ docopt>=0.6.2
 ExifRead>=2.1.2
 packbits>=0.6
 Pillow>=7.1.0
-psd-tools3>=1.8.2
+psd-tools>=1.10.0
 tqdm>=4.26.0

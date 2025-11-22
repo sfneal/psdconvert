@@ -19,8 +19,8 @@ class ConvertPSD:
         return destination
 
     def load(self):
-        psd = PSDImage.load(self.src)
-        merged_image = psd.as_PIL()
+        psd = PSDImage.open(self.src)
+        merged_image = psd.topil()
         del psd
         return merged_image
 
