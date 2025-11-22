@@ -5,7 +5,7 @@ from setuptools import setup, find_packages
 def get_version():
     filename = os.path.join(os.path.dirname(__file__), 'psdconvert', '_version.py')
     with open(filename, 'rb') as fp:
-        return fp.read().decode('utf8').split('=')[1].strip(" \n'")
+        return fp.read().decode('utf8').split('=')[1].strip().strip("'")
 
 
 setup(
