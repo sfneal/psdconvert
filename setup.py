@@ -13,7 +13,7 @@ setup(
     version=get_version(),
     packages=find_packages(),
     install_requires=[
-        'psd_tools3>=1.8.2',
+        'psd_tools>=1.10.0',
         'tqdm'
     ],
     url='https://github.com/mrstephenneal/psdconvert',
